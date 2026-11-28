@@ -1,0 +1,80 @@
+{
+  "checked": "2026-11-28",
+  "reviewedProfessorIds": [
+    1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21,
+    22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40,
+    41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59,
+    60, 61, 62, 63, 64
+  ],
+  "professors": {
+    "6": {
+      "profileUrl": "https://www.fd.ulaval.ca/faculte/repertoire-du-personnel/ivan-tchotourian",
+      "evidence": []
+    },
+    "7": {
+      "profileUrl": "https://www.fd.ulaval.ca/faculte/repertoire-du-personnel/cinthia-duclos",
+      "evidence": []
+    },
+    "20": {
+      "profileUrl": "https://www.fd.ulaval.ca/faculte/repertoire-du-personnel/marc-lacoursiere",
+      "evidence": []
+    },
+    "25": {
+      "profileUrl": "https://www.fd.ulaval.ca/faculte/repertoire-du-personnel/christine-morin",
+      "evidence": []
+    },
+    "26": {
+      "profileUrl": "https://www.fd.ulaval.ca/faculte/repertoire-du-personnel/francois-brochu",
+      "evidence": []
+    }
+  },
+  "universities": {
+    "McGill University": {
+      "summary": "校级博士资助：Chiu-Kay Lui CSC Fellowships，法学涵盖科技法、商法和农业法。",
+      "evidence": [
+        {
+          "scope": "school",
+          "kind": "doctoral_fellowship",
+          "text": "校级 CSC 博士资助（科技法、商法、农业法）",
+          "source": "https://www.mcgill.ca/gps/funding/chiu-kay-lui-csc-fellowships",
+          "quote": "Must hold a China Scholarship Council (CSC) scholarship",
+          "context": "Must be admitted to or registered in a doctoral degree program"
+        }
+      ]
+    },
+    "Université de Montréal": {
+      "summary": "校级 CSC 博士合作；官网另列 CSC 研究实习申请与材料指引。",
+      "evidence": [
+        {
+          "scope": "school",
+          "kind": "doctoral_partnership_and_internship_guidance",
+          "text": "校级 CSC 博士合作及 CSC 研究实习申请指引",
+          "source": "https://esp.umontreal.ca/bourses-et-financement/du-financement-pour-votre-reussite/",
+          "quote": "Stagiaires de formation ou de recherche du CSC",
+          "context": "Suivre attentivement la procédure d’admission adaptée à ce profil étudiant"
+        }
+      ]
+    },
+    "Université Laval": {
+      "summary": "校级研究实习指引在超过 12 个月的政府奖学金访问说明中提及 CSC。",
+      "evidence": [
+        {
+          "scope": "school",
+          "kind": "government_scholarship_duration_guidance",
+          "text": "校级实习指引：超 12 个月政府奖学金访问说明提及 CSC",
+          "source": "https://www.ulaval.ca/international/mobilite/etudiants-de-linternational/stage-de-formation-ou-de-recherche",
+          "quote": "Si toutefois vous avez reçu une bourse d’excellence de votre gouvernement (CSC, CAPES, JSPS, etc.) pour un séjour de recherche d’une durée supérieure à 12 mois",
+          "context": "veuillez contacter ULaval monde à l’adresse mobiliteentrante@monde.ulaval.ca"
+        }
+      ]
+    },
+    "Université de Sherbrooke": {
+      "summary": "校级国际研究实习渠道。",
+      "evidence": []
+    },
+    "UQAM": {
+      "summary": "校级 Stage de recherche 研究实习渠道。",
+      "evidence": []
+    }
+  }
+}

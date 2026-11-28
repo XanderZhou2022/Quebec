@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fbfdf8" />
+    <meta
+      name="description"
+      content="魁北克法学 CSC 短期研修指南。按学校、导师职级和研究方向，探索 64 位导师与 5 所院校的申请路径。"
+    />
+    <title>Québec · CSC 法学研修指南</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="data.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要内容</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#explore" aria-label="Québec 研修指南首页"
+          ><span class="brand-mark">q<span>·</span></span
+          ><span>Québec<span class="brand-sub">CSC 研修指南</span></span></a
+        >
+        <nav class="main-nav" aria-label="主导航">
+          <button
+            class="nav-item active"
+            data-view="explore"
+            aria-current="page"
+          >
+            导师探索
+          </button>
+          <button class="nav-item" data-view="schools">院校与 CSC</button>
+          <button class="nav-item" data-view="guide">申请路线</button>
+        </nav>
+        <button class="saved-nav" data-view="saved">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M6 4h12v17l-6-4-6 4z" /></svg
+          ><span>我的收藏</span><b id="saved-count">0</b>
+        </button>
+      </div>
+    </header>
+    <main id="main" class="page-shell">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> CSC–QUÉBEC · 2027–28</p>
+          <h1 id="hero-title">
+            让研究兴趣，<br />在魁北克找到<span class="title-accent"
+              >共鸣。</span
+            >
+          </h1>
+          <p class="hero-description">
+            从民法到商法，探索契合你的研究方向与导师。<br
+              class="desktop-break"
+            />把下一段学术旅程，从一个清晰的选择开始。
+          </p>
+          <div class="hero-meta">
+            <span><strong id="school-total">5</strong> 所院校</span><i></i
+            ><span><strong id="professor-total">64</strong> 位导师</span><i></i
+            ><span><strong>4</strong> 个月短期研修</span>
+          </div>
+        </div>
+        <aside class="hero-note">
+          <span class="note-kicker">YOUR NEXT CHAPTER</span>
+          <div class="note-art" aria-hidden="true">
+            <svg viewBox="0 0 280 112">
+              <path
+                class="art-land"
+                d="M0 107h280M20 107V72h36v35m-27-35V59h18v13m-9-13V42m-15 0h30M88 107V49h41v58M83 49l26-15 25 15M101 34V23h14v11M108 23V7m53 100V63h40v44m-44-44 24-16 24 16m-29-16V32h10v15m45 60V76h32v31m-26-31V60h20v16"
+              />
+              <path
+                class="art-water"
+                d="M0 97c25-9 45 9 72 0s40 4 64 0 42 7 68 0 50 5 76 0"
+              />
+              <path
+                class="art-window"
+                d="M98 62h7m8 0h7m-22 13h7m8 0h7m-22 13h7m8 0h7m56-13h7m7 0h7m-21 12h7m7 0h7"
+              />
+            </svg>
+          </div>
+          <p>一段跨越语言与法域的<br /><em>学术相遇。</em></p>
+          <div class="note-bottom">
+            <span>民商法 · 比较法 · 数字法</span
+            ><button data-view="guide" aria-label="查看申请路线">↗</button>
+          </div>
+        </aside>
+      </section>
+      <div id="explore-view" class="view">
+        <section class="directory" aria-labelledby="directory-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow muted">FIND YOUR SUPERVISOR</p>
+              <h2 id="directory-title">
+                探索研究导师<span id="directory-total">64</span>
+              </h2>
+            </div>
+            <p class="section-caption">好的研究，从共同的问题开始。</p>
+          </div>
+          <div
+            class="school-tabs"
+            id="school-tabs"
+            role="group"
+            aria-label="按学校筛选"
+          ></div>
+          <div class="directory-layout">
+            <aside class="filter-panel" aria-label="导师筛选条件">
+              <div class="filter-title">
+                <h3>筛选条件</h3>
+                <button id="reset-filters" class="text-button">重置</button>
+              </div>
+              <label class="filter-label" for="rank-filter">导师职级</label>
+              <div class="select-wrap">
+                <select id="rank-filter">
+                  <option value="">全部职级</option>
+                  <option>Full Professor</option>
+                  <option>Associate Professor</option>
+                  <option>Assistant Professor</option>
+                  <option>Professor</option>
+                </select>
+              </div>
+              <label class="filter-label" for="direction-filter"
+                >研究方向</label
+              >
+              <div class="select-wrap">
+                <select id="direction-filter">
+                  <option value="">全部研究方向</option>
+                </select>
+              </div>
+              <div
+                class="popular-directions"
+                id="popular-directions"
+                role="group"
+                aria-label="常用研究方向"
+              ></div>
+              <div class="csc-filter">
+                <p class="filter-label">CSC 相关信息</p>
+                <div
+                  id="csc-tabs"
+                  class="csc-tabs"
+                  role="group"
+                  aria-label="按 CSC 信息筛选"
+                ></div>
+              </div>
+              <p class="filter-label">联系优先级</p>
+              <div
+                class="priority-options"
+                role="group"
+                aria-label="联系优先级"
+              >
+                <button data-priority="A" aria-pressed="false">
+                  <span class="priority-dot a"></span>A 优先</button
+                ><button data-priority="B" aria-pressed="false">
+                  <span class="priority-dot b"></span>B 扩展</button
+                ><button data-priority="C" aria-pressed="false">
+                  <span class="priority-dot c"></span>C 备选
+                </button>
+              </div>
+              <div class="filter-footnote">
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 11v6m0-10v1" />
+                </svg>
+                <p>按研究方向匹配导师，结合 A / B / C 安排联系顺序。</p>
+              </div>
+              <a
+                class="source-download"
+                href="Quebec_CSC_Law_2027.xlsx"
+                download
+                >下载原始资料 <span>↙</span></a
+              >
+            </aside>
+            <div class="results-area">
+              <div class="search-row">
+                <div class="search-box">
+                  <svg aria-hidden="true" viewBox="0 0 24 24">
+                    <circle cx="10.5" cy="10.5" r="6.5" />
+                    <path d="m16 16 5 5" /></svg
+                  ><label class="sr-only" for="search"
+                    >搜索导师、方向或关键词</label
+                  ><input
+                    id="search"
+                    type="search"
+                    placeholder="搜索导师、方向或关键词…"
+                    autocomplete="off"
+                  /><kbd>/</kbd>
+                </div>
+                <label class="sr-only" for="sort">排序方式</label
+                ><select id="sort">
+                  <option value="priority">优先级排序</option>
+                  <option value="name">姓名 A–Z</option>
+                  <option value="school">按学校排序</option>
+                </select>
+              </div>
+              <div class="results-summary">
+                <p id="results-count" role="status" aria-live="polite"></p>
+                <span id="filter-summary">全部研究方向</span>
+              </div>
+              <div id="professor-grid" class="professor-grid"></div>
+              <div id="empty-state" class="empty-state" hidden>
+                <span>⌕</span>
+                <h3>暂时没有匹配的导师</h3>
+                <p>试试其他关键词，或放宽筛选条件。</p>
+                <button id="empty-reset" class="primary-button">
+                  清除筛选
+                </button>
+              </div>
+              <p class="evidence-note">
+                <span class="status-dot"></span>资料更新 · 2026.11.28
+              </p>
+            </div>
+          </div>
+        </section>
+      </div>
+      <section
+        id="schools-view"
+        class="view"
+        hidden
+        aria-labelledby="schools-title"
+      >
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow muted">UNIVERSITIES & PATHWAYS</p>
+            <h2 id="schools-title">院校与 CSC</h2>
+          </div>
+          <p class="section-caption">从学术匹配，走向明确的接收路径。</p>
+        </div>
+        <div class="info-banner">
+          浏览各校研究访问路径、CSC 合作项目与行政联系方式。
+        </div>
+        <div id="schools-grid" class="schools-grid"></div>
+      </section>
+      <section
+        id="guide-view"
+        class="view"
+        hidden
+        aria-labelledby="guide-title"
+      >
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow muted">YOUR APPLICATION ROADMAP</p>
+            <h2 id="guide-title">申请路线</h2>
+          </div>
+          <p class="section-caption">把大目标，拆成下一件具体的小事。</p>
+        </div>
+        <div class="info-banner">
+          面向 2027–28 CSC–Québec 3C 四个月研修，从资格准备到邀请函与正式申请。
+        </div>
+        <div id="guide-list" class="guide-list"></div>
+      </section>
+      <footer class="site-footer">
+        <div>
+          <span class="footer-brand">Québec<span>·</span></span>
+          <p>让每一次选择，更接近你的研究。</p>
+        </div>
+        <p>CSC–Québec · 法学短期研修<br /><span>资料更新 · 2026.11.28</span></p>
+      </footer>
+    </main>
+    <dialog id="professor-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-top">
+        <span class="eyebrow muted">SUPERVISOR PROFILE</span
+        ><button
+          id="close-dialog"
+          class="icon-button"
+          aria-label="关闭导师详情"
+        >
+          ×
+        </button>
+      </div>
+      <div id="dialog-content"></div>
+    </dialog>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <noscript
+      ><p class="noscript-message">
+        请启用 JavaScript 以使用导师筛选功能；也可直接<a
+          href="Quebec_CSC_Law_2027.xlsx"
+          >下载原始资料</a
+        >。
+      </p></noscript
+    >
+  </body>
+</html>

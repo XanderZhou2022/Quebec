@@ -1,0 +1,1394 @@
+{
+  "checked": "2026-11-28",
+  "scope": "All 64 listed official profiles, distinct official supplementary sources, linked PDF CVs (up to two per profile), and five institutional CSC/research-internship sources.",
+  "professors": [
+    {
+      "id": 1,
+      "name": "Michelle Cumyn",
+      "university": "McGill University",
+      "pages": [
+        {
+          "url": "https://www.mcgill.ca/law/profs/cumyn-michelle",
+          "effective_url": "https://www.mcgill.ca/law/profs/cumyn-michelle",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 17051,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Jonathan Chan",
+      "university": "McGill University",
+      "pages": [
+        {
+          "url": "https://www.mcgill.ca/law/profs/chan-jonathan",
+          "effective_url": "https://www.mcgill.ca/law/profs/chan-jonathan",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 9143,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Pascale Dufour",
+      "university": "Université de Montréal",
+      "pages": [
+        {
+          "url": "https://droit.umontreal.ca/en/faculty/the-team/professors/details/in/in32812/sg/Pascale%20Dufour/",
+          "effective_url": "https://droit.umontreal.ca/en/faculty/the-team/professors/details/in/in32812/sg/Pascale%20Dufour/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 10524,
+          "name_present": true
+        },
+        {
+          "url": "https://droit.umontreal.ca/en/faculty/communications/news-details/news/detail/News/nominations-professorales-au-sein-de-la-faculte-de-droit/",
+          "effective_url": "https://droit.umontreal.ca/en/faculty/communications/news-details/news/detail/News/nominations-professorales-au-sein-de-la-faculte-de-droit/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 4645,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Marie Annik Grégoire",
+      "university": "Université de Montréal",
+      "pages": [
+        {
+          "url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in14923/sg/Marie%20Annik%20Gr%C3%A9goire/",
+          "effective_url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in14923/sg/Marie%20Annik%20Gr%C3%A9goire/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 9915,
+          "name_present": true
+        },
+        {
+          "url": "https://droit.umontreal.ca/en/faculty/communications/news-details/news/detail/News/marie-annik-gregoire-nouvelle-titulaire-de-la-chaire-jean-louis-baudouin-en-droit-civil/",
+          "effective_url": "https://droit.umontreal.ca/en/faculty/communications/news-details/news/detail/News/marie-annik-gregoire-nouvelle-titulaire-de-la-chaire-jean-louis-baudouin-en-droit-civil/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 5130,
+          "name_present": true
+        },
+        {
+          "url": "https://droit.umontreal.ca/fileadmin/droit/documents/PDF/Profs_CV/CV_marie-annik_gregoire_FR.pdf",
+          "effective_url": "https://droit.umontreal.ca/fileadmin/droit/documents/PDF/Profs_CV/CV_marie-annik_gregoire_FR.pdf",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 19227,
+          "name_present": true
+        },
+        {
+          "url": "https://droit.umontreal.ca/fileadmin/droit/documents/PDF/Profs_CV/CV_marie-annik_gregoire_EN.pdf",
+          "effective_url": "https://droit.umontreal.ca/fileadmin/droit/documents/PDF/Profs_CV/CV_marie-annik_gregoire_EN.pdf",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 18795,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Maya Cachecho",
+      "university": "Université de Montréal",
+      "pages": [
+        {
+          "url": "https://droit.umontreal.ca/en/faculty/the-team/professors/details/in/in22258/sg/Maya%20Cachecho/",
+          "effective_url": "https://droit.umontreal.ca/en/faculty/the-team/professors/details/in/in22258/sg/Maya%20Cachecho/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 8816,
+          "name_present": true
+        },
+        {
+          "url": "https://professeurs.uqam.ca/professeur/zannou.ledy_rivas/",
+          "effective_url": "https://professeurs.uqam.ca/professeur/zannou.ledy_rivas/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 10235,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Ivan Tchotourian",
+      "university": "Université Laval",
+      "pages": [
+        {
+          "url": "https://www.fd.ulaval.ca/faculte/repertoire-du-personnel/ivan-tchotourian",
+          "effective_url": "https://www.fd.ulaval.ca/faculte/repertoire-du-personnel/ivan-tchotourian",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 42734,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Cinthia Duclos",
+      "university": "Université Laval",
+      "pages": [
+        {
+          "url": "https://www.fd.ulaval.ca/faculte/repertoire-du-personnel/cinthia-duclos",
+          "effective_url": "https://www.fd.ulaval.ca/faculte/repertoire-du-personnel/cinthia-duclos",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 29477,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Marie-Hélène Dufour",
+      "university": "Université de Sherbrooke",
+      "pages": [
+        {
+          "url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/marie-helene-dufour",
+          "effective_url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/marie-helene-dufour",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 30598,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Nathalie Vézina",
+      "university": "Université de Sherbrooke",
+      "pages": [
+        {
+          "url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/nathalie-vezina/",
+          "effective_url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/nathalie-vezina/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 51784,
+          "name_present": true
+        },
+        {
+          "url": "https://www.usherbrooke.ca/droit/fileadmin/sites/droit/documents/personnel/professeurs/nathalie-vezina/CV_-_version_reguliere__2023-10-01_.pdf",
+          "effective_url": "https://www.usherbrooke.ca/droit/fileadmin/sites/droit/documents/personnel/professeurs/nathalie-vezina/CV_-_version_reguliere__2023-10-01_.pdf",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 48248,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Ledy Rivas Zannou",
+      "university": "UQAM",
+      "pages": [
+        {
+          "url": "https://juris.uqam.ca/equipe-enseignante/professeurs-reguliers/professeur/zannou.ledy_rivas/",
+          "effective_url": "https://juris.uqam.ca/equipe-enseignante/professeurs-reguliers/professeur/zannou.ledy_rivas/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 12323,
+          "name_present": true
+        },
+        {
+          "url": "https://fspd.uqam.ca/a-la-une/bienvenue-a-ledy-rivas-zannou-au-dsj/",
+          "effective_url": "https://fspd.uqam.ca/a-la-une/bienvenue-a-ledy-rivas-zannou-au-dsj/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 5737,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Yaëll Emerich",
+      "university": "McGill University",
+      "pages": [
+        {
+          "url": "https://www.mcgill.ca/law/profs/emerich-yaell",
+          "effective_url": "https://www.mcgill.ca/law/profs/emerich-yaell",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 23890,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Rosalie Jukier",
+      "university": "McGill University",
+      "pages": [
+        {
+          "url": "https://www.mcgill.ca/law/profs/jukier-rosalie",
+          "effective_url": "https://www.mcgill.ca/law/profs/jukier-rosalie",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 11991,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Helge Dedek",
+      "university": "McGill University",
+      "pages": [
+        {
+          "url": "https://www.mcgill.ca/law/profs/dedek-helge",
+          "effective_url": "https://www.mcgill.ca/law/profs/dedek-helge",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 7485,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Fabien Gélinas",
+      "university": "McGill University",
+      "pages": [
+        {
+          "url": "https://www.mcgill.ca/law/profs/gelinas-fabien",
+          "effective_url": "https://www.mcgill.ca/law/profs/gelinas-fabien",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 7792,
+          "name_present": true
+        },
+        {
+          "url": "https://www.mcgill.ca/law/files/law/gelinas_fabien-academic_cv-april_2020.pdf",
+          "effective_url": "https://www.mcgill.ca/law/files/law/gelinas_fabien-academic_cv-april_2020.pdf",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 99745,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Peer Zumbansen",
+      "university": "McGill University",
+      "pages": [
+        {
+          "url": "https://www.mcgill.ca/law/profs/zumbansen-peer",
+          "effective_url": "https://www.mcgill.ca/law/profs/zumbansen-peer",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 14073,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Catherine Walsh",
+      "university": "McGill University",
+      "pages": [
+        {
+          "url": "https://www.mcgill.ca/law/profs/walsh-catherine",
+          "effective_url": "https://www.mcgill.ca/law/profs/walsh-catherine",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 6667,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Jérémy Boulanger-Bonnelly",
+      "university": "McGill University",
+      "pages": [
+        {
+          "url": "https://www.mcgill.ca/law/fr/profs/boulanger-bonnelly-jeremy",
+          "effective_url": "https://www.mcgill.ca/law/fr/profs/boulanger-bonnelly-jeremy",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 10297,
+          "name_present": true
+        },
+        {
+          "url": "https://www.mcgill.ca/law/files/law/jbbonnelly-cv-fr-20260801.pdf",
+          "effective_url": "https://www.mcgill.ca/law/files/law/jbbonnelly-cv-fr-20260801.pdf",
+          "status": 200,
+          "error": "",
+          "hits": [
+            {
+              "term": "CSC",
+              "context": "se). 2. « Contributions civilistes à l’interprétation des lois constitutionnelles canadiennes » (2025) 70:2 Revue de droit de McGill 203. o Cité par la Cour suprême du Canada dans Taylor c. Terre-Neuve-et-Labrador, 2026 CSC 5 et dans Riddle c. ivari, 2026 CSC 9. o Prix du meilleur article du concours annuel de rédaction de la Revue de droit de McGill (2026, ex aequo) o Prix Publication en français Louise-Dandurand du Fonds de recherche du Québec – Société et culture (2026). Jérémy Boulanger-Bonnelly 3 3. « Justice cen"
+            },
+            {
+              "term": "CSC",
+              "context": " l’interprétation des lois constitutionnelles canadiennes » (2025) 70:2 Revue de droit de McGill 203. o Cité par la Cour suprême du Canada dans Taylor c. Terre-Neuve-et-Labrador, 2026 CSC 5 et dans Riddle c. ivari, 2026 CSC 9. o Prix du meilleur article du concours annuel de rédaction de la Revue de droit de McGill (2026, ex aequo) o Prix Publication en français Louise-Dandurand du Fonds de recherche du Québec – Société et culture (2026). Jérémy Boulanger-Bonnelly 3 3. « Justice centrée sur la personne et règlement de"
+            }
+          ],
+          "characters": 40213,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Julie Biron",
+      "university": "Université de Montréal",
+      "pages": [
+        {
+          "url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in19261/sg/Julie%20Biron/",
+          "effective_url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in19261/sg/Julie%20Biron/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 9120,
+          "name_present": true
+        },
+        {
+          "url": "http://droit.umontreal.ca/fileadmin/droit/documents/PDF/Profs_CV/CV_julie_biron_FR.pdf",
+          "effective_url": "https://droit.umontreal.ca/fileadmin/droit/documents/PDF/Profs_CV/CV_julie_biron_FR.pdf",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 6453,
+          "name_present": true
+        },
+        {
+          "url": "http://droit.umontreal.ca/fileadmin/droit/documents/PDF/Profs_CV/CV_julie_biron_EN.pdf",
+          "effective_url": "https://droit.umontreal.ca/fileadmin/droit/documents/PDF/Profs_CV/CV_julie_biron_EN.pdf",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 6290,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Stéphane Rousseau",
+      "university": "Université de Montréal",
+      "pages": [
+        {
+          "url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in14482/sg/St%C3%A9phane%20Rousseau/",
+          "effective_url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in14482/sg/St%C3%A9phane%20Rousseau/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 32387,
+          "name_present": true
+        },
+        {
+          "url": "https://droit.umontreal.ca/fileadmin/droit/documents/PDF/Profs_CV/CV_Ste%CC%81phane_Rousseau_20240724.pdf",
+          "effective_url": "https://droit.umontreal.ca/fileadmin/droit/documents/PDF/Profs_CV/CV_Ste%CC%81phane_Rousseau_20240724.pdf",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 66919,
+          "name_present": true
+        },
+        {
+          "url": "https://droit.umontreal.ca/fileadmin/droit/documents/PDF/Profs_CV/CV_Ste%CC%81phane_Rousseau_20240724_EN.pdf",
+          "effective_url": "https://droit.umontreal.ca/fileadmin/droit/documents/PDF/Profs_CV/CV_Ste%CC%81phane_Rousseau_20240724_EN.pdf",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 14109,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Marc Lacoursière",
+      "university": "Université Laval",
+      "pages": [
+        {
+          "url": "https://www.fd.ulaval.ca/faculte/repertoire-du-personnel/marc-lacoursiere",
+          "effective_url": "https://www.fd.ulaval.ca/faculte/repertoire-du-personnel/marc-lacoursiere",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 40711,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Anne-Sophie Hulin",
+      "university": "Université de Sherbrooke",
+      "pages": [
+        {
+          "url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/anne-sophie-hulin",
+          "effective_url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/anne-sophie-hulin",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 29480,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Patrick Mignault",
+      "university": "Université de Sherbrooke",
+      "pages": [
+        {
+          "url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/patrick-mignault",
+          "effective_url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/patrick-mignault",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 32184,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Hélène Piquet",
+      "university": "UQAM",
+      "pages": [
+        {
+          "url": "https://juris.uqam.ca/equipe-enseignante/professeurs-reguliers/professeur/piquet.helene/",
+          "effective_url": "https://juris.uqam.ca/equipe-enseignante/professeurs-reguliers/professeur/piquet.helene/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 7782,
+          "name_present": true
+        },
+        {
+          "url": "https://professeurs.uqam.ca/professeur/piquet.helene/",
+          "effective_url": "https://professeurs.uqam.ca/professeur/piquet.helene/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 5585,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Geneviève Saumier",
+      "university": "Université de Montréal",
+      "pages": [
+        {
+          "url": "https://recherche.umontreal.ca/chercheur/is/in37629/",
+          "effective_url": "https://recherche.umontreal.ca/chercheur/is/in37629/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 4856,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Christine Morin",
+      "university": "Université Laval",
+      "pages": [
+        {
+          "url": "https://www.fd.ulaval.ca/faculte/repertoire-du-personnel/christine-morin",
+          "effective_url": "https://www.fd.ulaval.ca/faculte/repertoire-du-personnel/christine-morin",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 76424,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "name": "François Brochu",
+      "university": "Université Laval",
+      "pages": [
+        {
+          "url": "https://www.fd.ulaval.ca/faculte/repertoire-du-personnel/francois-brochu",
+          "effective_url": "https://www.fd.ulaval.ca/faculte/repertoire-du-personnel/francois-brochu",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 33432,
+          "name_present": true
+        },
+        {
+          "url": "https://www.ffgg.ulaval.ca/faculte/departement-des-sciences-geomatiques/personnel-enseignant/francois-brochu",
+          "effective_url": "https://www.ffgg.ulaval.ca/faculte/departement-des-sciences-geomatiques/personnel-enseignant/francois-brochu",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 2092,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Philippe Fortin",
+      "university": "UQAM",
+      "pages": [
+        {
+          "url": "https://juris.uqam.ca/equipe-enseignante/professeurs-reguliers/professeur/fortin.philippe/",
+          "effective_url": "https://juris.uqam.ca/equipe-enseignante/professeurs-reguliers/professeur/fortin.philippe/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 6919,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Lara Khoury",
+      "university": "McGill University",
+      "pages": [
+        {
+          "url": "https://www.mcgill.ca/law/profs/khoury-lara",
+          "effective_url": "https://www.mcgill.ca/law/profs/khoury-lara",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 17620,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Konstanze von Schütz",
+      "university": "McGill University",
+      "pages": [
+        {
+          "url": "https://www.mcgill.ca/law/profs/schutz-konstanze-von",
+          "effective_url": "https://www.mcgill.ca/law/profs/schutz-konstanze-von",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 6559,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Andrea K. Bjorklund",
+      "university": "McGill University",
+      "pages": [
+        {
+          "url": "https://www.mcgill.ca/law/profs/bjorklund-andrea",
+          "effective_url": "https://www.mcgill.ca/law/profs/bjorklund-andrea",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 6460,
+          "name_present": true
+        },
+        {
+          "url": "https://www.mcgill.ca/law/files/law/bjorklund_andrea_cv_april_2020.pdf",
+          "effective_url": "https://www.mcgill.ca/law/files/law/bjorklund_andrea_cv_april_2020.pdf",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 76959,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Richard Janda",
+      "university": "McGill University",
+      "pages": [
+        {
+          "url": "https://www.mcgill.ca/law/profs/janda-richard",
+          "effective_url": "https://www.mcgill.ca/law/profs/janda-richard",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 5671,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "name": "Pierre-Emmanuel Moyse",
+      "university": "McGill University",
+      "pages": [
+        {
+          "url": "https://www.mcgill.ca/law/profs/moyse-pierre-emmanuel",
+          "effective_url": "https://www.mcgill.ca/law/profs/moyse-pierre-emmanuel",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 12024,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Élise Charpentier",
+      "university": "Université de Montréal",
+      "pages": [
+        {
+          "url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in14639/sg/%C3%89lise%20Charpentier/",
+          "effective_url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in14639/sg/%C3%89lise%20Charpentier/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 6399,
+          "name_present": true
+        },
+        {
+          "url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/sebastien-lanctot",
+          "effective_url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/sebastien-lanctot",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 31106,
+          "name_present": true
+        },
+        {
+          "url": "http://droit.umontreal.ca/fileadmin/droit/documents/PDF/Profs_CV/CV_elise_charpentier_FR.pdf",
+          "effective_url": "https://droit.umontreal.ca/fileadmin/droit/documents/PDF/Profs_CV/CV_elise_charpentier_FR.pdf",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 5788,
+          "name_present": true
+        },
+        {
+          "url": "http://droit.umontreal.ca/fileadmin/droit/documents/PDF/Profs_CV/CV_elise_charpentier_EN.pdf",
+          "effective_url": "https://droit.umontreal.ca/fileadmin/droit/documents/PDF/Profs_CV/CV_elise_charpentier_EN.pdf",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 5810,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Jérémie Torres-Ceyte",
+      "university": "Université de Montréal",
+      "pages": [
+        {
+          "url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in29788/sg/J%C3%A9r%C3%A9mie%20Torres-Ceyte/",
+          "effective_url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in29788/sg/J%C3%A9r%C3%A9mie%20Torres-Ceyte/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 5750,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Patrice Deslauriers",
+      "university": "Université de Montréal",
+      "pages": [
+        {
+          "url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in13998/sg/Patrice%20Deslauriers/",
+          "effective_url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in13998/sg/Patrice%20Deslauriers/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 8894,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "name": "Sophie Morin",
+      "university": "Université de Montréal",
+      "pages": [
+        {
+          "url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in19195/sg/Sophie%20Morin/",
+          "effective_url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in19195/sg/Sophie%20Morin/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 5147,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Vincent Gautrais",
+      "university": "Université de Montréal",
+      "pages": [
+        {
+          "url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in14999/sg/Vincent%20Gautrais/",
+          "effective_url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in14999/sg/Vincent%20Gautrais/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 34886,
+          "name_present": true
+        },
+        {
+          "url": "http://droit.umontreal.ca/fileadmin/droit/documents/PDF/Profs_CV/CV_vincent_gautrais_FR.pdf",
+          "effective_url": "https://droit.umontreal.ca/fileadmin/droit/documents/PDF/Profs_CV/CV_vincent_gautrais_FR.pdf",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 28886,
+          "name_present": true
+        },
+        {
+          "url": "http://droit.umontreal.ca/fileadmin/droit/documents/PDF/Profs_CV/CV_vincent_gautrais_EN.pdf",
+          "effective_url": "https://droit.umontreal.ca/fileadmin/droit/documents/PDF/Profs_CV/CV_vincent_gautrais_EN.pdf",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 25880,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "name": "Nicolas Vermeys",
+      "university": "Université de Montréal",
+      "pages": [
+        {
+          "url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in15004/sg/Nicolas%20Vermeys/",
+          "effective_url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in15004/sg/Nicolas%20Vermeys/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 32811,
+          "name_present": true
+        },
+        {
+          "url": "https://droit.umontreal.ca/fileadmin/droit/documents/PDF/Profs_CV/CV_Nicolas_Vermeys_janv2020.pdf",
+          "effective_url": "https://droit.umontreal.ca/fileadmin/droit/documents/PDF/Profs_CV/CV_Nicolas_Vermeys_janv2020.pdf",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 60490,
+          "name_present": true
+        },
+        {
+          "url": "http://droit.umontreal.ca/fileadmin/droit/documents/PDF/Profs_CV/CV_nicolas_vermeys_EN.pdf",
+          "effective_url": "https://droit.umontreal.ca/fileadmin/droit/documents/PDF/Profs_CV/CV_nicolas_vermeys_EN.pdf",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 34932,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "name": "Harith Al-Dabbagh",
+      "university": "Université de Montréal",
+      "pages": [
+        {
+          "url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in19338/sg/Harith%20Al-Dabbagh/",
+          "effective_url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in19338/sg/Harith%20Al-Dabbagh/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 11220,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Pierre Larouche",
+      "university": "Université de Montréal",
+      "pages": [
+        {
+          "url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in28933/sg/Pierre%20Larouche/",
+          "effective_url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in28933/sg/Pierre%20Larouche/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 11100,
+          "name_present": true
+        },
+        {
+          "url": "https://droit.umontreal.ca/fileadmin/droit/documents/PDF/Profs_CV/CV_pierre_larouche_FR.pdf",
+          "effective_url": "https://droit.umontreal.ca/fileadmin/droit/documents/PDF/Profs_CV/CV_pierre_larouche_FR.pdf",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 27769,
+          "name_present": true
+        },
+        {
+          "url": "https://droit.umontreal.ca/fileadmin/droit/documents/PDF/Profs_CV/CV_pierre_larouche_eng.pdf",
+          "effective_url": "https://droit.umontreal.ca/fileadmin/droit/documents/PDF/Profs_CV/CV_pierre_larouche_eng.pdf",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 26129,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Lukas Vanhonnaeker",
+      "university": "Université de Montréal",
+      "pages": [
+        {
+          "url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in33017/sg/Lukas%20Vanhonnaeker/",
+          "effective_url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in33017/sg/Lukas%20Vanhonnaeker/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 7995,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Shana Chaffai-Parent",
+      "university": "Université de Montréal",
+      "pages": [
+        {
+          "url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in31458/sg/Shana%20Chaffai-Parent/",
+          "effective_url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in31458/sg/Shana%20Chaffai-Parent/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 4380,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Alain Roy",
+      "university": "Université de Montréal",
+      "pages": [
+        {
+          "url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in14204/sg/Alain%20Roy/",
+          "effective_url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in14204/sg/Alain%20Roy/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 6694,
+          "name_present": true
+        },
+        {
+          "url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/sebastien-lanctot",
+          "effective_url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/sebastien-lanctot",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 31106,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Sibidi Emmanuel Darankoum",
+      "university": "Université de Montréal",
+      "pages": [
+        {
+          "url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in14640/sg/Sibidi%20Emmanuel%20Darankoum/",
+          "effective_url": "https://droit.umontreal.ca/faculte/lequipe/corps-professoral/fiche/in/in14640/sg/Sibidi%20Emmanuel%20Darankoum/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 8479,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Alexandra Popovici",
+      "university": "Université de Sherbrooke",
+      "pages": [
+        {
+          "url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/alexandra-popovici",
+          "effective_url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/alexandra-popovici",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 53805,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "name": "Pascal Fréchette",
+      "university": "Université de Sherbrooke",
+      "pages": [
+        {
+          "url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/pascal-frechette",
+          "effective_url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/pascal-frechette",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 19302,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Sébastien Lanctôt",
+      "university": "Université de Sherbrooke",
+      "pages": [
+        {
+          "url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/sebastien-lanctot",
+          "effective_url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/sebastien-lanctot",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 31106,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "name": "Arthur Oulaï",
+      "university": "Université de Sherbrooke",
+      "pages": [
+        {
+          "url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/arthur-oulai",
+          "effective_url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/arthur-oulai",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 27829,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "name": "Andréanne Malacket",
+      "university": "Université de Sherbrooke",
+      "pages": [
+        {
+          "url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/andreanne-malacket",
+          "effective_url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/andreanne-malacket",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 45315,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Michaël Lessard",
+      "university": "Université de Sherbrooke",
+      "pages": [
+        {
+          "url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/michael-lessard",
+          "effective_url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/michael-lessard",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 53093,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "name": "Mathieu Devinat",
+      "university": "Université de Sherbrooke",
+      "pages": [
+        {
+          "url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/mathieu-devinat",
+          "effective_url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/mathieu-devinat",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 43177,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "name": "Marie-Claude Desjardins",
+      "university": "Université de Sherbrooke",
+      "pages": [
+        {
+          "url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/marie-claude-desjardins",
+          "effective_url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/marie-claude-desjardins",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 51812,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "name": "Edith Vézina",
+      "university": "Université de Sherbrooke",
+      "pages": [
+        {
+          "url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/edith-vezina",
+          "effective_url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/edith-vezina",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 25363,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "name": "Laurence Marquis",
+      "university": "Université de Sherbrooke",
+      "pages": [
+        {
+          "url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/laurence-marquis",
+          "effective_url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/laurence-marquis",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 52685,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "name": "Marie-Eve Arbour",
+      "university": "Université Laval",
+      "pages": [
+        {
+          "url": "https://www.fd.ulaval.ca/faculte/repertoire-du-personnel/marie-eve-arbour",
+          "effective_url": "https://www.fd.ulaval.ca/faculte/repertoire-du-personnel/marie-eve-arbour",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 36516,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "name": "Aurore Benadiba",
+      "university": "Université Laval",
+      "pages": [
+        {
+          "url": "https://www.fd.ulaval.ca/faculte/repertoire-du-personnel/aurore-benadiba",
+          "effective_url": "https://www.fd.ulaval.ca/faculte/repertoire-du-personnel/aurore-benadiba",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 14389,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "name": "Charlaine Bouchard",
+      "university": "Université Laval",
+      "pages": [
+        {
+          "url": "https://www.fd.ulaval.ca/faculte/repertoire-du-personnel/charlaine-bouchard",
+          "effective_url": "https://www.fd.ulaval.ca/faculte/repertoire-du-personnel/charlaine-bouchard",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 44894,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Karounga Diawara",
+      "university": "Université Laval",
+      "pages": [
+        {
+          "url": "https://www.fd.ulaval.ca/faculte/repertoire-du-personnel/karounga-diawara",
+          "effective_url": "https://www.fd.ulaval.ca/faculte/repertoire-du-personnel/karounga-diawara",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 33564,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "name": "Sylvette Guillemard",
+      "university": "Université Laval",
+      "pages": [
+        {
+          "url": "https://www.fd.ulaval.ca/faculte/repertoire-du-personnel/sylvette-guillemard",
+          "effective_url": "https://www.fd.ulaval.ca/faculte/repertoire-du-personnel/sylvette-guillemard",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 38606,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "name": "Gabriel-Arnaud Berthold",
+      "university": "UQAM",
+      "pages": [
+        {
+          "url": "https://juris.uqam.ca/equipe-enseignante/professeurs-reguliers/professeur/berthold.gabriel-arnaud/",
+          "effective_url": "https://juris.uqam.ca/equipe-enseignante/professeurs-reguliers/professeur/berthold.gabriel-arnaud/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 4022,
+          "name_present": true
+        },
+        {
+          "url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/marie-claude-desjardins",
+          "effective_url": "https://www.usherbrooke.ca/droit/faculte/personnel/corps-professoral/marie-claude-desjardins",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 51812,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "name": "Gaële Gidrol-Mistral",
+      "university": "UQAM",
+      "pages": [
+        {
+          "url": "https://juris.uqam.ca/equipe-enseignante/professeurs-reguliers/professeur/gidrol-mistral.gaele/",
+          "effective_url": "https://juris.uqam.ca/equipe-enseignante/professeurs-reguliers/professeur/gidrol-mistral.gaele/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 26126,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "name": "Vincent Karim",
+      "university": "UQAM",
+      "pages": [
+        {
+          "url": "https://juris.uqam.ca/equipe-enseignante/professeurs-reguliers/professeur/karim.vincent/",
+          "effective_url": "https://juris.uqam.ca/equipe-enseignante/professeurs-reguliers/professeur/karim.vincent/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 20216,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "name": "Guillaume Laganière",
+      "university": "UQAM",
+      "pages": [
+        {
+          "url": "https://juris.uqam.ca/equipe-enseignante/professeurs-reguliers/professeur/laganiere.guillaume/",
+          "effective_url": "https://juris.uqam.ca/equipe-enseignante/professeurs-reguliers/professeur/laganiere.guillaume/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 7511,
+          "name_present": true
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "name": "Josiane Rioux Collin",
+      "university": "UQAM",
+      "pages": [
+        {
+          "url": "https://juris.uqam.ca/equipe-enseignante/professeurs-reguliers/professeur/rioux_collin.josiane/",
+          "effective_url": "https://juris.uqam.ca/equipe-enseignante/professeurs-reguliers/professeur/rioux_collin.josiane/",
+          "status": 200,
+          "error": "",
+          "hits": [],
+          "characters": 9572,
+          "name_present": true
+        }
+      ]
+    }
+  ],
+  "universities": [
+    {
+      "name": "McGill University",
+      "page": {
+        "url": "https://www.mcgill.ca/gps/funding/chiu-kay-lui-csc-fellowships",
+        "effective_url": "https://www.mcgill.ca/gps/funding/chiu-kay-lui-csc-fellowships",
+        "status": 200,
+        "error": "",
+        "hits": [
+          {
+            "term": "CSC",
+            "context": "Chiu-Kay Lui CSC Fellowships | Graduate and Postdoctoral Studies - McGill University McGill University Graduate and Postdoctoral Studies Enter your keywords Main navigation Home About Graduate Students Postdocs For GPCs & GPDs Funding Thesis Contact myProgress McGill.CA / Graduate and Postdoctoral Studies / Funding"
+          },
+          {
+            "term": "CSC",
+            "context": "g for Travel Internship Funding Opportunities International Student & Postdoctoral Funding Opportunities Anti-Black Racism Initiative Recruitment Awards Indigenous Graduate Excellence Recruitment Fellowship Chiu-Kay Lui CSC Fellowships Dr. Joanne Jepson Fellowship Getting Paid & Maintaining Fellowship Faculty & staff Chiu-Kay Lui CSC Fellowships The fellowships were established in 2025 by Chiu-Kay Robert Lui, MD CM 1977. They aim to support Chinese, China Scholarship Council scholars pursuing doctoral degrees in STEM,"
+          },
+          {
+            "term": "CSC",
+            "context": "ack Racism Initiative Recruitment Awards Indigenous Graduate Excellence Recruitment Fellowship Chiu-Kay Lui CSC Fellowships Dr. Joanne Jepson Fellowship Getting Paid & Maintaining Fellowship Faculty & staff Chiu-Kay Lui CSC Fellowships The fellowships were established in 2025 by Chiu-Kay Robert Lui, MD CM 1977. They aim to support Chinese, China Scholarship Council scholars pursuing doctoral degrees in STEM, Medicine and Health Sciences, as well as some areas of research in Law at McGill. Value and Duration $16,000 to"
+          },
+          {
+            "term": "China Scholarship",
+            "context": "s Dr. Joanne Jepson Fellowship Getting Paid & Maintaining Fellowship Faculty & staff Chiu-Kay Lui CSC Fellowships The fellowships were established in 2025 by Chiu-Kay Robert Lui, MD CM 1977. They aim to support Chinese, China Scholarship Council scholars pursuing doctoral degrees in STEM, Medicine and Health Sciences, as well as some areas of research in Law at McGill. Value and Duration $16,000 to cover the cost of international fee differential Funding is renewable for up to 3 years Deadline Application deadline: April 23, 2026 R"
+          },
+          {
+            "term": "China Scholarship",
+            "context": " Value and Duration $16,000 to cover the cost of international fee differential Funding is renewable for up to 3 years Deadline Application deadline: April 23, 2026 Results announced: May 2026 Eligibility 1. Must hold a China Scholarship Council (CSC) scholarship 2. Must be admitted to or registered in a doctoral degree program in the following faculties/units at McGill: Agricultural and Environmental Sciences Biological and Biomedical Engineering Biophysics Dental Medicine and Oral Health Sciences Engineering Medicine and Health S"
+          },
+          {
+            "term": "CSC",
+            "context": " to cover the cost of international fee differential Funding is renewable for up to 3 years Deadline Application deadline: April 23, 2026 Results announced: May 2026 Eligibility 1. Must hold a China Scholarship Council (CSC) scholarship 2. Must be admitted to or registered in a doctoral degree program in the following faculties/units at McGill: Agricultural and Environmental Sciences Biological and Biomedical Engineering Biophysics Dental Medicine and Oral Health Sciences Engineering Medicine and Health Sciences Integ"
+          }
+        ],
+        "characters": 3572
+      }
+    },
+    {
+      "name": "Université de Montréal",
+      "page": {
+        "url": "https://esp.umontreal.ca/bourses-et-financement/du-financement-pour-votre-reussite/",
+        "effective_url": "https://esp.umontreal.ca/bourses-et-financement/du-financement-pour-votre-reussite/",
+        "status": 200,
+        "error": "",
+        "hits": [
+          {
+            "term": "China Scholarship",
+            "context": "our en connaître les modalités, consultez le site Web du Ministère de l'Enseignement supérieur . Bourses d'études doctorales de l'Université de Montréal (UdeM) en partenariat avec les universités chinoises ciblées et le China Scholarship Council (CSC) Ces bourses sont offertes aux personnes étudiantes chinoises qui désirent poursuivre des études de doctorat à l'Université de Montréal : China Scholarship Council (CSC) . Étudiantes et étudiants réguliers du CSC : Remplir le formulaire de demande d’admission Acquitter les frais d’admi"
+          },
+          {
+            "term": "CSC",
+            "context": "tés, consultez le site Web du Ministère de l'Enseignement supérieur . Bourses d'études doctorales de l'Université de Montréal (UdeM) en partenariat avec les universités chinoises ciblées et le China Scholarship Council (CSC) Ces bourses sont offertes aux personnes étudiantes chinoises qui désirent poursuivre des études de doctorat à l'Université de Montréal : China Scholarship Council (CSC) . Étudiantes et étudiants réguliers du CSC : Remplir le formulaire de demande d’admission Acquitter les frais d’admission Fournir"
+          },
+          {
+            "term": "China Scholarship",
+            "context": "ariat avec les universités chinoises ciblées et le China Scholarship Council (CSC) Ces bourses sont offertes aux personnes étudiantes chinoises qui désirent poursuivre des études de doctorat à l'Université de Montréal : China Scholarship Council (CSC) . Étudiantes et étudiants réguliers du CSC : Remplir le formulaire de demande d’admission Acquitter les frais d’admission Fournir tous les documents additionnels requis Stagiaires de formation ou de recherche du CSC : Suivre attentivement la procédure d’admission adaptée à ce profil é"
+          },
+          {
+            "term": "CSC",
+            "context": "chinoises ciblées et le China Scholarship Council (CSC) Ces bourses sont offertes aux personnes étudiantes chinoises qui désirent poursuivre des études de doctorat à l'Université de Montréal : China Scholarship Council (CSC) . Étudiantes et étudiants réguliers du CSC : Remplir le formulaire de demande d’admission Acquitter les frais d’admission Fournir tous les documents additionnels requis Stagiaires de formation ou de recherche du CSC : Suivre attentivement la procédure d’admission adaptée à ce profil étudiant Rempl"
+          },
+          {
+            "term": "CSC",
+            "context": "uncil (CSC) Ces bourses sont offertes aux personnes étudiantes chinoises qui désirent poursuivre des études de doctorat à l'Université de Montréal : China Scholarship Council (CSC) . Étudiantes et étudiants réguliers du CSC : Remplir le formulaire de demande d’admission Acquitter les frais d’admission Fournir tous les documents additionnels requis Stagiaires de formation ou de recherche du CSC : Suivre attentivement la procédure d’admission adaptée à ce profil étudiant Remplir attentivement la demande d’admission adap"
+          },
+          {
+            "term": "CSC",
+            "context": "l (CSC) . Étudiantes et étudiants réguliers du CSC : Remplir le formulaire de demande d’admission Acquitter les frais d’admission Fournir tous les documents additionnels requis Stagiaires de formation ou de recherche du CSC : Suivre attentivement la procédure d’admission adaptée à ce profil étudiant Remplir attentivement la demande d’admission adaptée à ce profil étudiant Fournir tous les documents additionnels requis Programme de bourses d'excellence pour étudiants étrangers (PBEEE) Les Fonds de recherche du Québec a"
+          }
+        ],
+        "characters": 10146
+      }
+    },
+    {
+      "name": "Université Laval",
+      "page": {
+        "url": "https://www.ulaval.ca/international/mobilite/etudiants-de-linternational/stage-de-formation-ou-de-recherche",
+        "effective_url": "https://www.ulaval.ca/international/mobilite/etudiants-de-linternational/stage-de-formation-ou-de-recherche",
+        "status": 200,
+        "error": "",
+        "hits": [
+          {
+            "term": "CSC",
+            "context": "istance et frais d’assurance si applicables); respecter l’exigence relative à la durée maximale du stage, qui est de 12 mois par cycle d’études. Si toutefois vous avez reçu une bourse d’excellence de votre gouvernement (CSC, CAPES, JSPS, etc.) pour un séjour de recherche d’une durée supérieure à 12 mois, veuillez contacter ULaval monde à l’adresse mobiliteentrante@monde.ulaval.ca . Si vous n’avez ni la citoyenneté ni la résidence permanente du Canada, vous devez également: mener avec succès les démarches d’immigration"
+          }
+        ],
+        "characters": 5691
+      }
+    },
+    {
+      "name": "Université de Sherbrooke",
+      "page": {
+        "url": "https://www.usherbrooke.ca/international/fr/stages",
+        "effective_url": "https://www.usherbrooke.ca/international/fr/stages",
+        "status": 200,
+        "error": "",
+        "hits": [],
+        "characters": 23813
+      }
+    },
+    {
+      "name": "UQAM",
+      "page": {
+        "url": "https://sri.uqam.ca/stages-de-recherche/",
+        "effective_url": "https://sri.uqam.ca/stages-de-recherche/",
+        "status": 200,
+        "error": "",
+        "hits": [],
+        "characters": 8969
+      }
+    }
+  ]
+}
